@@ -1,4 +1,4 @@
-# README – S-type and A2-type Granite Crystallisation Paths
+# S-type and A2-type Granite Crystallisation Paths
 
 ## Overview
 
